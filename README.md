@@ -1,8 +1,8 @@
 # DCIT201 Assignment 1: OOP Principles in Java
 
-- **Name:** <Your Full Name>
-- **Student ID:** <Your Student ID>
-- **Repository:** https://github.com/<your-username>/dcit201-assignment1-java-<studentID>
+- **Name:** Reginald Kissiedu
+- **Student ID:** 22477281
+- **Repository:** https://github.com/Reginald-Kissiedu/dcit201-assignment1-java-22477281
 
 Requires Java 16 or later (Q3 and Q4 use pattern matching with `instanceof`).
 
@@ -147,4 +147,4 @@ An abstract class has methods with no body (`getChannel()`, `isValidRecipient()`
 
 ## AI use statement
 
-<Write this yourself and make it honest. For example: "I used Claude to help me understand the questions and to produce a first version of the code, which I then read, tested and can explain line by line." Or say you did not use AI.>
+I used Claude to help me understand the questions and find errors in my code
